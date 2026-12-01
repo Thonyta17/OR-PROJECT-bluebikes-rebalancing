@@ -1,0 +1,72 @@
+Here is where the project stands as of today (November 30).
+What's done
+Part 0: the FDC audit memo, submitted October 26.
+Part I: the Bluebikes progress report, submitted October 26.
+What's left
+Deliverable
+Due
+What it involves
+Part III: Presentation
+Thursday, December 10 (10 days)
+15 minutes to the class: the problem, model, and findings. Must include the slide "The Thing We Almost Got Wrong." Any team member may be asked to explain any constraint in Q&A
+Part II: Final Report
+Monday, December 14, 11:59 PM (14 days)
+Code the model in PuLP or Gurobi, solve it, check the results, and write the report
+Extra credit (optional, +5%)
+With the final report
+A 50 to 150 line Python checker for your own model, plus a test showing that it catches a deliberately broken version
+
+Final report structure (required)
+Executive Summary: non-technical; the problem, your recommendation, and its measurable impact.
+Problem Introduction: background and scope for a reader new to bike share.
+The Optimization Model: variables, objective, and constraints in plain English, with the reasoning behind each one.
+Solution, Sensitivity & Managerial Insights: the optimal plan, binding constraints, shadow prices, and what changes when key parameters move.
+Verification & Methodology Disclosure: which sanity checks you ran and what they found, plus an honest account of AI use. Since AI helped draft much of the formulation, this needs an audit log in the appendix (tool, what you asked, what it produced, how you checked it).
+Technical Appendices: full formulation, Python code, solver output, and AI logs.
+Grade weights still to earn
+Component
+Weight
+Formulation quality
+30%
+Solution, sensitivity, and insights
+25%
+Verification and disclosure
+15%
+Presentation
+10%
+
+That is 80% of the grade still ahead, and most of it depends on the solved model. So the next step is the PuLP code with the real September 2025 data. Since the presentation comes before the report, the model needs to be solved and analyzed by about December 7 so there is time to build the slides.
+GitHub note : the Bluebikes trip CSVs are large, and GitHub rejects files over 100 MB. Commit only the filtered 12-station September 2025 file, and add a line to the README explaining where the raw data comes from.
+
+Bluebikes project plan: who does what
+Who
+Role
+Main tasks
+Due
+Nuzaira
+Data
+Pull one month of trip data and the station file, pick 10 to 15 stations, count weekday 7 to 10 AM departures and arrivals, get docks and starting bikes, compute distances
+Dec 1
+Jia Ke
+Model and code
+Write the PuLP model, solve it with real data, run checks, run 2 to 3 "what if" tests, pull binding constraints and shadow prices
+Dec 3
+Thonyta
+Report and slides
+Write the intro and the plain-English model, document estimates, keep the AI audit log, build slides (including "The Thing We Almost Got Wrong"), add results
+Slides Dec 9, report Dec 13
+
+Team checkpoints
+Dec 3: check the data makes sense
+Dec 7: review results and pick key insights
+Dec 9: rehearse the 15-minute talk
+Dec 10: present, with everyone ready to explain any constraint
+Dec 13 to 14: final read, then submit by 11:59 PM on Dec 14
+No need to wait for data
+Jia Ke can build and test the model now on a two-station example: A has 10 bikes and needs 2, B has 2 and needs 8, so the answer should be to move 6 bikes in 1 trip.
+Thonyta can start the intro, model explanation, estimates, AI log, and slide template now.
+Agree today: the data format
+Station table: station_id, station_name, docks, bikes_start, departures, arrivals
+Distance table: distance for every pair of stations
+Optional: whoever has time after Dec 7 can build the +5% checker script.
+
