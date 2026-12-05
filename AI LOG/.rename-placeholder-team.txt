@@ -1,1 +1,0 @@
-This file was intentionally omitted from the atomic text-copy operation because the tool cannot safely transmit binary DOCX contents in a text push.
