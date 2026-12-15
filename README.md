@@ -27,7 +27,7 @@ Station A32004 cannot be fixed by trucks. It needs more docks, not more trucks.
 | `DATA/Raw data` | Where to download the raw trip file (too large for GitHub) |
 | `NOTEBOOKS/Model_Implementation.md` | Written summary of the model and results |
 | `DOCS/` | Data handoff notes and data work summary (PDF) |
-| `AI Logs/` | AI use logs for Nuzaira and Ke Jia. Thonyta's log is in Appendix D of the final report |
+| `AI Logs/` | AI use logs for Thonyta, Nuzaira and Ke Jia (the audit log is also in Appendix D of the final report) |
 | `Presentation` | Link to the final presentation slides |
 
 ## How to run
